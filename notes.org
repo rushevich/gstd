@@ -1,0 +1,14 @@
+#+TITLE: GSTD Development Notes
+#+AUTHOR: George Rushevich
+#+DATE: Saturday July 18, 2026
+* Development Notes
+
+This is a notes document tracking my development of gstd (george's standard library (very creative, I know))
+
+Mostly, I will put references that aid my development here, in addition to anything else that I see fit for tracking.
+
+** Referenced Sources
+
+   https://en.cppreference.com/cpp/memory/allocator/allocate
+   https://en.cppreference.com/cpp/memory/new/operator_new
+   https://en.cppreference.com/cpp/types/numeric_limits
